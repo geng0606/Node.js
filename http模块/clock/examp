@@ -1,0 +1,6 @@
+实现步骤：
+1.创建两个正则表达式，分别用来匹配<style>和<script>标签
+2.使用fs模块，读取需要被处理的html文件
+3.自定义resolveCSS方法，来写入index.css样式文件
+4.自定义resolveJS方法，来写入index.js样式文件
+5.自定义resolveHTML方法，来写入index.htl样式文件 

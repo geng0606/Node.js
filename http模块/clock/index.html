@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="ciewport" content="width=device-width,initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>首页</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <style>
+        html,
+        body{
+            marign: 0;
+            padding: 0;
+            height: 100%;
+            background-image: linear-gradient(to bottom right,red, gold);
+
+        }
+        .box{
+            width: 400px;
+            height: 250px;
+            background-color: rgha(255,255,255,0.6);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div id="HH">00</div>
+        <div>:</div>
+        <div id="mm">00</div>
+        <div>:</div>
+        <div id="ss">00</div>
+
+    </div>
+<script>
+    window.onload = function(){
+        //定时器,每间隔1 秒执行1次
+        setInterval(()=>{
+            var dt = new Date()
+            var HH = dt.gatHours()
+            var mm = getMinutes()
+            var ss = getSeconds()
+
+        })
+
+    }
+</script>
+
+</body>
+</html>
